@@ -1,8 +1,52 @@
 {
-  "count": 2510,
-  "published": 2299,
+  "count": 2553,
+  "published": 2342,
   "drafts": 211,
   "reports": [
+    {
+      "title": "贵州茅台（600519）投资研究报告",
+      "path": "reports/茅台/贵州茅台-research-20261201.md",
+      "bucket": "公司",
+      "group": "茅台",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-01",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "中国平安（601318.SH / 2318.HK）投资研究报告",
+      "path": "reports/平安集团/中国平安-research-20261130.md",
+      "bucket": "公司",
+      "group": "平安集团",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-30",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中国太保（601601.SH / 02601.HK）投资研究报告",
+      "path": "reports/中国太保/中国太保-research-20261130.md",
+      "bucket": "公司",
+      "group": "中国太保",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-30",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中国人寿（601628.SH / 2628.HK）投资研究报告",
+      "path": "reports/中国人寿/中国人寿-research-20261130.md",
+      "bucket": "公司",
+      "group": "中国人寿",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-30",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "国常会资本市场表态与居民财富中的股票占比：国际对比与中国未来",
       "path": "reports/居民财富中的股票占比-国常会与中国展望-20261127.md",
@@ -103,6 +147,17 @@
       "ticker": ""
     },
     {
+      "title": "招商银行（600036.SH / 3968.HK）投资研究报告",
+      "path": "reports/招商银行/招商银行-research-20261119.md",
+      "bucket": "公司",
+      "group": "招商银行",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-19",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "快手2026Q3财报精读：广告和电商同步收缩，利润几乎归零，自由现金流仍为负",
       "path": "reports/快手/快手-earnings-2026Q3.md",
       "bucket": "公司",
@@ -111,6 +166,17 @@
       "type": "财报",
       "date": "2026-11-19",
       "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "宇通客车（600066.SH）四大师综合投资研究",
+      "path": "reports/宇通客车/宇通客车-research-20261119.md",
+      "bucket": "公司",
+      "group": "宇通客车",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-19",
+      "date_source": "文件名",
       "ticker": ""
     },
     {
@@ -131,6 +197,17 @@
       "group": "腾讯",
       "series": "",
       "type": "财报",
+      "date": "2026-11-18",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "罗莱生活（002293.SZ）投资研究报告",
+      "path": "reports/罗莱生活/罗莱生活-research-20261118.md",
+      "bucket": "公司",
+      "group": "罗莱生活",
+      "series": "",
+      "type": "研究",
       "date": "2026-11-18",
       "date_source": "文件名",
       "ticker": ""
@@ -191,6 +268,39 @@
       "ticker": ""
     },
     {
+      "title": "泸州老窖（000568.SZ）投资研究报告",
+      "path": "reports/泸州老窖/泸州老窖-research-20261113.md",
+      "bucket": "公司",
+      "group": "泸州老窖",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "古井贡酒（000596.SZ / 200596.SZ）投资研究报告",
+      "path": "reports/古井贡酒/古井贡酒-research-20261113.md",
+      "bucket": "公司",
+      "group": "古井贡酒",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "五粮液（000858.SZ）四大师投研报告",
+      "path": "reports/五粮液/五粮液-research-20261113.md",
+      "bucket": "公司",
+      "group": "五粮液",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "抽检判决与范围",
       "path": "reports/英伟达/黄仁勋事件-20261112/audit/report-audit-summary.md",
       "bucket": "公司",
@@ -213,10 +323,43 @@
       "ticker": ""
     },
     {
+      "title": "金发科技（600143.SH）投资研究报告（2026-11-11 更新版）",
+      "path": "reports/金发科技/金发科技-research-20261111.md",
+      "bucket": "公司",
+      "group": "金发科技",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-11",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "A股红利波段自选池",
+      "path": "reports/A股红利波段自选池-20261105.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-05",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "现代牙科（03600.HK）研究报告",
       "path": "reports/现代牙科/现代牙科研究报告-20261104.md",
       "bucket": "公司",
       "group": "现代牙科",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-04",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "晶方科技（603005.SH）投资研究报告",
+      "path": "reports/晶方科技/晶方科技-research-20261104.md",
+      "bucket": "公司",
+      "group": "晶方科技",
       "series": "",
       "type": "研究",
       "date": "2026-11-04",
@@ -235,6 +378,17 @@
       "ticker": "06618.HK"
     },
     {
+      "title": "中际旭创（300308.SZ / 03308.HK）四大师投资研究报告",
+      "path": "reports/中际旭创/中际旭创-research-20261104.md",
+      "bucket": "公司",
+      "group": "中际旭创",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-04",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "谷歌（Alphabet）研究报告：搜索还在增长，AI 投入何时变成股东现金？",
       "path": "reports/Google/谷歌研究报告-20261104.md",
       "bucket": "公司",
@@ -242,6 +396,17 @@
       "series": "",
       "type": "研究",
       "date": "2026-11-04",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "分众传媒（002027.SZ）投资研究报告",
+      "path": "reports/分众传媒/分众传媒-research-20261103.md",
+      "bucket": "公司",
+      "group": "分众传媒",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-03",
       "date_source": "文件名",
       "ticker": ""
     },
@@ -297,6 +462,39 @@
       "series": "",
       "type": "公众号",
       "date": "2026-10-31",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "神火股份（000933.SZ）投资研究报告",
+      "path": "reports/神火股份/神火股份-research-20261030.md",
+      "bucket": "公司",
+      "group": "神火股份",
+      "series": "",
+      "type": "研究",
+      "date": "2026-10-30",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "云铝股份（000807.SZ）投资研究报告",
+      "path": "reports/云铝股份/云铝股份-research-20261030.md",
+      "bucket": "公司",
+      "group": "云铝股份",
+      "series": "",
+      "type": "研究",
+      "date": "2026-10-30",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中国平安（601318.SH / 02318.HK）四大师投资研究报告",
+      "path": "reports/平安集团/中国平安-research-20261029.md",
+      "bucket": "公司",
+      "group": "平安集团",
+      "series": "",
+      "type": "研究",
+      "date": "2026-10-29",
       "date_source": "文件名",
       "ticker": ""
     },
@@ -499,6 +697,17 @@
       "ticker": ""
     },
     {
+      "title": "海洋王（002724.SZ）四大师投资研究报告",
+      "path": "reports/海洋王/海洋王-research-20261021.md",
+      "bucket": "公司",
+      "group": "海洋王",
+      "series": "",
+      "type": "研究",
+      "date": "2026-10-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "段永平雪球归档来源与完整性说明",
       "path": "reports/泡泡玛特/证据/段永平雪球归档-20261021/来源与完整性说明.md",
       "bucket": "公司",
@@ -582,6 +791,17 @@
       "group": "唯品会",
       "series": "research-20261021",
       "type": "底稿",
+      "date": "2026-10-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "利通电子（603629.SH）投资研究报告",
+      "path": "reports/利通电子/利通电子-research-20261021.md",
+      "bucket": "公司",
+      "group": "利通电子",
+      "series": "",
+      "type": "研究",
       "date": "2026-10-21",
       "date_source": "文件名",
       "ticker": ""
@@ -1104,6 +1324,17 @@
       "ticker": ""
     },
     {
+      "title": "亨通光电（600487.SH）四大师投资研究报告",
+      "path": "reports/亨通光电/亨通光电-research-20261019.md",
+      "bucket": "公司",
+      "group": "亨通光电",
+      "series": "",
+      "type": "研究",
+      "date": "2026-10-19",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "财务表",
       "path": "reports/七公司投资研究-20261002/腾讯/财务表.md",
       "bucket": "专题",
@@ -1247,6 +1478,17 @@
       "ticker": ""
     },
     {
+      "title": "中际旭创（300308.SZ / 03308.HK）四大师投资研究报告",
+      "path": "reports/中际旭创/中际旭创-research-20261016.md",
+      "bucket": "公司",
+      "group": "中际旭创",
+      "series": "",
+      "type": "研究",
+      "date": "2026-10-16",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "MiniMax研究报告：来源、冲突与核验边界",
       "path": "reports/MINIMAX/深度研究核验-20261016/来源与核验.md",
       "bucket": "公司",
@@ -1265,6 +1507,28 @@
       "series": "",
       "type": "研究",
       "date": "2026-10-16",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中国平安（601318.SH / 02318.HK）四大师投资研究报告",
+      "path": "reports/平安集团/中国平安-research-20261015.md",
+      "bucket": "公司",
+      "group": "平安集团",
+      "series": "",
+      "type": "研究",
+      "date": "2026-10-15",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中国平安（601318.SH / 02318.HK）四大师投资研究报告",
+      "path": "reports/平安集团/中国平安-research-20261010.md",
+      "bucket": "公司",
+      "group": "平安集团",
+      "series": "",
+      "type": "研究",
+      "date": "2026-10-10",
       "date_source": "文件名",
       "ticker": ""
     },
@@ -1599,6 +1863,28 @@
       "ticker": ""
     },
     {
+      "title": "贵州茅台（600519.SH）投资研究报告",
+      "path": "reports/茅台/贵州茅台-research-20260930.md",
+      "bucket": "公司",
+      "group": "茅台",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-30",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中国平安（601318.SH / 02318.HK）四大师投资研究报告",
+      "path": "reports/平安集团/中国平安-research-20260928.md",
+      "bucket": "公司",
+      "group": "平安集团",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-28",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "除了你自己，没人关心你的成本价",
       "path": "reports/公众号-除了你自己没人关心你的成本价-20260928.md",
       "bucket": "专题",
@@ -1830,6 +2116,17 @@
       "ticker": ""
     },
     {
+      "title": "分众传媒（002027.SZ）投资研究报告",
+      "path": "reports/分众传媒/分众传媒-research-20260924.md",
+      "bucket": "公司",
+      "group": "分众传媒",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-24",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "快手与 MiniMax：护城河与五年盈利推演",
       "path": "reports/快手与MiniMax-护城河与五年盈利推演-20260922.md",
       "bucket": "专题",
@@ -1980,6 +2277,17 @@
       "series": "",
       "type": "公众号",
       "date": "2026-09-12",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "神剑股份（002361.SZ）投资研究报告",
+      "path": "reports/神剑股份/神剑股份-research-20260908.md",
+      "bucket": "公司",
+      "group": "神剑股份",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-08",
       "date_source": "文件名",
       "ticker": ""
     },
@@ -3370,6 +3678,17 @@
       "ticker": ""
     },
     {
+      "title": "金发科技（600143.SH）投资研究报告",
+      "path": "reports/金发科技/金发科技-research-20260904.md",
+      "bucket": "公司",
+      "group": "金发科技",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-04",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "技术分析冲力系统实证检验：三万次事件的证伪记录",
       "path": "reports/技术分析冲力系统实证检验-20260904.md",
       "bucket": "专题",
@@ -3388,6 +3707,17 @@
       "series": "",
       "type": "研究",
       "date": "2026-09-04",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "罗莱生活（002293.SZ）投资研究报告",
+      "path": "reports/罗莱生活/罗莱生活-research-20260903.md",
+      "bucket": "公司",
+      "group": "罗莱生活",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-03",
       "date_source": "文件名",
       "ticker": ""
     },
@@ -3469,6 +3799,28 @@
       "ticker": ""
     },
     {
+      "title": "美的集团 投资研究报告（四大师综合分析）",
+      "path": "reports/美的集团/美的集团-research-20260831.md",
+      "bucket": "公司",
+      "group": "美的集团",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-31",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "格力电器（000651.SZ）投资研究报告",
+      "path": "reports/格力电器/格力电器-research-20260831.md",
+      "bucket": "公司",
+      "group": "格力电器",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-31",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "美团这27亿利润，有35亿不是主业赚的",
       "path": "reports/美团/美团-公众号-2026Q2扭亏成色-20260829.md",
       "bucket": "公司",
@@ -3497,6 +3849,39 @@
       "group": "英伟达",
       "series": "",
       "type": "财报",
+      "date": "2026-08-28",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "福耀玻璃 投资研究报告",
+      "path": "reports/福耀玻璃/福耀玻璃-research-20260828.md",
+      "bucket": "公司",
+      "group": "福耀玻璃",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-28",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "杭电股份（603618.SH）投资研究报告",
+      "path": "reports/杭电股份/杭电股份-research-20260828.md",
+      "bucket": "公司",
+      "group": "杭电股份",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-28",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中国平安（601318.SH / 02318.HK）四大师投资研究报告",
+      "path": "reports/平安集团/中国平安-research-20260828.md",
+      "bucket": "公司",
+      "group": "平安集团",
+      "series": "",
+      "type": "研究",
       "date": "2026-08-28",
       "date_source": "文件名",
       "ticker": ""
@@ -3667,6 +4052,17 @@
       "ticker": ""
     },
     {
+      "title": "中策橡胶（603049.SH）投资研究报告",
+      "path": "reports/中策橡胶/中策橡胶-research-20260826.md",
+      "bucket": "公司",
+      "group": "中策橡胶",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-26",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "MiniMax（0100.HK）三大报表逐项解析",
       "path": "reports/MINIMAX/MiniMax-三大报表解析-1H2026-20260826.md",
       "bucket": "公司",
@@ -3674,6 +4070,17 @@
       "series": "",
       "type": "研究",
       "date": "2026-08-26",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "青岛啤酒（600600.SH / 0168.HK）投资研究报告",
+      "path": "reports/青岛啤酒/青岛啤酒-research-20260825.md",
+      "bucket": "公司",
+      "group": "青岛啤酒",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-25",
       "date_source": "文件名",
       "ticker": ""
     },
@@ -3689,10 +4096,32 @@
       "ticker": ""
     },
     {
+      "title": "恒瑞医药（600276.SH / 01276.HK）投资研究报告",
+      "path": "reports/恒瑞医药/恒瑞医药-research-20260825.md",
+      "bucket": "公司",
+      "group": "恒瑞医药",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-25",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "快手现在是否值得买：可灵折价的三个前提",
       "path": "reports/快手/快手-现在是否值得买-可灵折价的三个前提-20260825.md",
       "bucket": "公司",
       "group": "快手",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-25",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "分众传媒（002027.SZ）投资研究报告",
+      "path": "reports/分众传媒/分众传媒-research-20260825.md",
+      "bucket": "公司",
+      "group": "分众传媒",
       "series": "",
       "type": "研究",
       "date": "2026-08-25",
@@ -4492,12 +4921,45 @@
       "ticker": ""
     },
     {
+      "title": "中国能建（601868.SH / 03996.HK）投资研究报告",
+      "path": "reports/中国能建/中国能建-research-20260812.md",
+      "bucket": "公司",
+      "group": "中国能建",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-12",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "泡泡玛特深度研究：护城河、生命周期与增长点（2026-08-11）",
       "path": "reports/泡泡玛特/泡泡玛特-深度研究-护城河与生命周期-20260811.md",
       "bucket": "公司",
       "group": "泡泡玛特",
       "series": "",
       "type": "深度系列",
+      "date": "2026-08-11",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "招商银行（600036.SH / 3968.HK）投资研究报告",
+      "path": "reports/招商银行/招商银行-research-20260811.md",
+      "bucket": "公司",
+      "group": "招商银行",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-11",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "五粮液（000858.SZ）投资研究报告",
+      "path": "reports/五粮液/五粮液-research-20260811.md",
+      "bucket": "公司",
+      "group": "五粮液",
+      "series": "",
+      "type": "研究",
       "date": "2026-08-11",
       "date_source": "文件名",
       "ticker": ""
@@ -27611,6 +28073,17 @@
       "type": "财报",
       "date": "2024-11-21",
       "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "金融词典 —— 配《招商银行投资研究报告》学习版",
+      "path": "reports/招商银行/金融词典.md",
+      "bucket": "公司",
+      "group": "招商银行",
+      "series": "",
+      "type": "研究",
+      "date": "",
+      "date_source": "缺失",
       "ticker": ""
     }
   ]
