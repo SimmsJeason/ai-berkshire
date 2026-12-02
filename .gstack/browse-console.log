@@ -1,0 +1,28 @@
+[2026-08-25T02:22:14.897Z] [error] Access to fetch at 'https://vcf.bing.com/bd/verify?IID=BdVerify&SFX=1&IG=9A8E711EE410477FA165755B51D44F88' from origin 'https://cn.bing.com' has been blocked by CORS policy: The 'Access-Control-Allow-Origin' header has a value 'https://www.bing.com' that is not equal to the supplied origin. Have the server send the header with a valid value.
+[2026-08-25T02:22:14.897Z] [error] Failed to load resource: net::ERR_FAILED
+[2026-08-25T02:22:24.464Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:22:24.464Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:22:24.464Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:22:24.464Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:22:24.464Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:22:24.746Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:22:24.746Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:22:24.746Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:22:24.746Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:22:24.746Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:22:25.314Z] [error] Access to fetch at 'https://vcf.bing.com/bd/verify?IID=BdVerify&SFX=1&IG=12513EBDD02A4BB0A3A1CB82569C4FFF' from origin 'https://cn.bing.com' has been blocked by CORS policy: The 'Access-Control-Allow-Origin' header has a value 'https://www.bing.com' that is not equal to the supplied origin. Have the server send the header with a valid value.
+[2026-08-25T02:22:25.314Z] [error] Failed to load resource: net::ERR_FAILED
+[2026-08-25T02:22:35.927Z] [debug] Error
+[2026-08-25T02:22:38.016Z] [endGroup] 
+[2026-08-25T02:23:01.012Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:23:01.012Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:23:01.012Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:23:01.012Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:23:01.012Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:23:01.378Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:23:01.378Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:23:01.378Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:23:01.378Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:23:01.378Z] [verbose] Rendering was performed in a subtree hidden by content-visibility.
+[2026-08-25T02:23:03.106Z] [error] Access to fetch at 'https://vcf.bing.com/bd/verify?IID=BdVerify&SFX=1&IG=4068AE54E52F4C979B22F4991669C12A' from origin 'https://cn.bing.com' has been blocked by CORS policy: The 'Access-Control-Allow-Origin' header has a value 'https://www.bing.com' that is not equal to the supplied origin. Have the server send the header with a valid value.
+[2026-08-25T02:23:03.106Z] [error] Failed to load resource: net::ERR_FAILED
