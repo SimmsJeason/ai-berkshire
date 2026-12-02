@@ -86,22 +86,30 @@ reports/{公司名}/
 
 ## GitHub 操作
 
-- 本地克隆路径：`~/ai-berkshire/`
-- 远程仓库：`https://github.com/xbtlin/ai-berkshire.git`
-- 推送前先 `git pull --rebase origin main`（远程经常有新提交）
+- 本地克隆路径：`~/IdeaProjects/ai-berkshire/`
+- `origin` = 自己的 fork：`git@github.com:SimmsJeason/ai-berkshire.git`（SSH；本机 HTTPS 无凭据）
+- `upstream` = 原作者仓库：`https://github.com/xbtlin/ai-berkshire.git`
+- **`main` 只做上游镜像，不放自己的提交**；自己的报告一律开分支（如 `reports/xxx-YYYYMMDD`），推 fork 后开 PR 到 `xbtlin:main`
+- 同步上游：`git fetch upstream && git checkout main && git merge --ff-only upstream/main && git push origin main`
+- 非仓库协作者时不要 `git push upstream main`，会 403
 - commit message 用中文，描述清楚改了什么
 - 不要推送中间过程文件（如 data_collection.md），只推最终报告
 
 ## 常用命令
 
 ```bash
-# 推送报告到GitHub
-cd ~/ai-berkshire
+# 新增报告并提 PR
+cd ~/IdeaProjects/ai-berkshire
+git fetch upstream
+git checkout -b reports/xxx-YYYYMMDD upstream/main   # 基于上游最新开分支
 python3 tools/reports_index.py          # 先刷新研究索引（必做）
 git add reports/xxx.md reports/README.md reports/index.json README.md
 git commit -m "添加xxx报告"
-git pull --rebase origin main
-git push origin main
+git push -u origin reports/xxx-YYYYMMDD
+# 然后到 GitHub 开 PR：base 选 xbtlin:main
+
+# 同步上游更新（自己的活都在分支上，main 保持镜像）
+git fetch upstream && git checkout main && git merge --ff-only upstream/main && git push origin main
 ```
 
 ```bash
