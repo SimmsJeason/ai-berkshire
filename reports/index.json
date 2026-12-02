@@ -1,8 +1,63 @@
 {
-  "count": 2510,
-  "published": 2299,
+  "count": 2515,
+  "published": 2304,
   "drafts": 211,
   "reports": [
+    {
+      "title": "疑似误杀待复核（95家）",
+      "path": "reports/A股主板优质公司池-20261202/05-疑似误杀待复核.md",
+      "bucket": "筛选池",
+      "group": "A股主板优质公司池-20261202",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "金融板块（40家，单列）",
+      "path": "reports/A股主板优质公司池-20261202/04-金融板块.md",
+      "bucket": "筛选池",
+      "group": "A股主板优质公司池-20261202",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "A股主板 T3合格池（414家）",
+      "path": "reports/A股主板优质公司池-20261202/03-T3合格池.md",
+      "bucket": "筛选池",
+      "group": "A股主板优质公司池-20261202",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "A股主板 T2优质（242家）",
+      "path": "reports/A股主板优质公司池-20261202/02-T2优质名单.md",
+      "bucket": "筛选池",
+      "group": "A股主板优质公司池-20261202",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "A股主板 T1核心（80家）",
+      "path": "reports/A股主板优质公司池-20261202/01-T1核心名单.md",
+      "bucket": "筛选池",
+      "group": "A股主板优质公司池-20261202",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "国常会资本市场表态与居民财富中的股票占比：国际对比与中国未来",
       "path": "reports/居民财富中的股票占比-国常会与中国展望-20261127.md",

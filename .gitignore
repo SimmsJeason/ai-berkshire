@@ -41,3 +41,6 @@ reports/portfolio-latest.md
 
 # 阅读站点构建产物（由 tools/build_site.py 生成）
 site/
+
+# A股主板筛选的原始抓数缓存（约 107MB，由 tools/mainboard_screen.py fetch 生成）
+/data/ashare_mainboard/
