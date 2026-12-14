@@ -1,8 +1,52 @@
 {
-  "count": 2515,
-  "published": 2304,
+  "count": 2519,
+  "published": 2308,
   "drafts": 211,
   "reports": [
+    {
+      "title": "建仓与卖出纪律框架 + 距建仓价与烟蒂机会体检",
+      "path": "reports/建仓与卖出纪律框架-20261204.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-04",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "大博医疗（002901.SZ）投资研究报告",
+      "path": "reports/大博医疗/大博医疗-research-20261203.md",
+      "bucket": "公司",
+      "group": "大博医疗",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-03",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "吉比特（603444.SH）四大师综合投资研究报告",
+      "path": "reports/吉比特/吉比特-research-20261203.md",
+      "bucket": "公司",
+      "group": "吉比特",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-03",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "三七互娱（002555.SZ）投资研究报告",
+      "path": "reports/三七互娱/三七互娱-research-20261203.md",
+      "bucket": "公司",
+      "group": "三七互娱",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-03",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "疑似误杀待复核（95家）",
       "path": "reports/A股主板优质公司池-20261202/05-疑似误杀待复核.md",
